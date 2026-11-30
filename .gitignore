@@ -1,0 +1,13 @@
+# Installed dependencies, including copied folders, at any depth
+node_modules*/
+
+# Local environment files may contain passwords and other secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local logs and Windows metadata
+*.log
+desktop.ini
+Thumbs.db
